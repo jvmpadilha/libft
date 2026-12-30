@@ -110,8 +110,7 @@ Hello, World!
 ## AI Usage
 
 ChatGPT was used as a learning and debugging assistant
-to clarify C programming concepts, review implementations,
-and identify potential errors.
+to clarify C programming concepts and review implementations.
 
 ## Author
 
@@ -123,8 +122,3 @@ and identify potential errors.
 [LinkedIn](https://www.linkedin.com/in/joao-vitor-padilha-26a070250/)
 
 
-### AI Usage
-
-ChatGPT was used as a learning tool to help understand C programming concepts.
-
-AI assistance was also used to clarify programming concepts and review the project's structure.
