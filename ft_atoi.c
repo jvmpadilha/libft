@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *str)
 {
-	int	sum;
-	int	sign;
-	int	i;
+	long	sum;
+	int		sign;
+	int		i;
 
 	sum = 0;
 	sign = 1;
