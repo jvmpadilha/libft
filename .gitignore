@@ -1,0 +1,13 @@
+
+# Object files
+*.o
+
+# Static libraries
+*.a
+
+# Executable files
+a.out
+*.exe
+
+# IDE settings
+.vscode/
